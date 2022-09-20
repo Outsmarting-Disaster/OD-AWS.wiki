@@ -1,6 +1,6 @@
 
 # **Welcome to the OD-AWS wiki!**
-OD-AWS weather station was automatically created due to the high price of AWS in the market, now everyone can have their own AWS, OD-AWS is supported with stm32f4 and supports two GPRS and LoRa connections, GPRS has the main connection for uploading data to the server, and LoRa uses mesh concept ![mesh concept](https://github.com/Outsmarting-Disaster/OD-AWS/blob/main/wiki/meshConcept.png) to receive sensor data from anywhere.
+OD-AWS | automatically weather station was created due to the high price of AWS in the market, now everyone can have their own AWS, OD-AWS is supported with stm32f4 and supports two GPRS and LoRa connections, GPRS has the main connection for uploading data to the server, and LoRa uses mesh concept ![mesh concept](https://github.com/Outsmarting-Disaster/OD-AWS/blob/main/wiki/meshConcept.png) to receive sensor data from anywhere.
 > 
 OD-AWS use data structure JSON with [arduinojson](https://github.com/bblanchon/ArduinoJson) and using POST method GPRS with [Arduino-SIM800L-driver](https://github.com/ostaquet/Arduino-SIM800L-driver).
 
