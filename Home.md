@@ -20,7 +20,7 @@ set up your platformio.ini
 `monitor_speed = 115200`
 and initialize in /src/main.cpp `HardwareSerial Serial2(PD6, PD5);` `Serial2.begin(115200);` You can print everything you want on the monitor to **Serial2**
 
-* calibration
+## calibration
 >
  You can set all functions in default configuration `/src/main.cpp` [DF Robot SEN0186](https://wiki.dfrobot.com/APRS_Weather_Station_Sensor_Kit_SEN0186)
 >
