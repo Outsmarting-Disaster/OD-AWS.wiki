@@ -4,7 +4,7 @@ Welcome to the OD-AWS wiki!
 # environment requirements
 1. vscode recommendation
 2. install io platform extension
-3. prepare your board to connect stlink port & serial pin with FTDI usb and connect to selected pin![connection](https://github.com/Outsmarting-Disaster/OD-AWS/blob/main/wiki/board. jpeg)
+3. prepare your board to connect stlink port & serial pin with FTDI usb and connect to selected pin ![connection](https://github.com/Outsmarting-Disaster/OD-AWS/blob/main/wiki/board.jpeg)
 > *note don't include your vcc stlink & FTDI
 > "if you don't have FTDI, you can have serial by connecting arduino to UART pin, yup you can print serial now"
 4. power supply or battrey, the board works in the range of 3.7 - 4.6 v, so you set the 1860 battrey already in use
